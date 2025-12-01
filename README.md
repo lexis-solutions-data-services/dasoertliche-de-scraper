@@ -18,13 +18,30 @@
 | Stat | Value |
 |------|-------|
 | **Version** | `0.0.3` |
-| **Last Update** | Nov 30, 2025 |
+| **Last Update** | Dec 1, 2025 |
 
 ---
 
 
 
 The Das Örtliche Scraper is a web scraping tool that extracts business directory data from the official German directory service. It is useful for lead generation, market research, competitive analysis, and anyone interested in analyzing business opportunities in the German market.
+
+
+## 💻 Integration Examples
+
+This repository includes example code showing how to integrate the `dasoertliche-de-scraper` actor into your projects.
+
+You can find example implementations in the [`examples/`](./examples) folder:
+- **TypeScript/JavaScript**: See [`examples/typescript/`](./examples/typescript) for a complete TypeScript example
+- **Python**: See [`examples/python/`](./examples/python) for a complete Python example
+
+Each example includes:
+- Ready-to-use code templates
+- Setup instructions
+- Documentation links
+
+---
+
 
 ## Use Cases
 
